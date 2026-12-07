@@ -2,6 +2,10 @@
 
 # Laravel Rust Auto Translate
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-auto-translate?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-auto-translate/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-auto-translate/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-auto-translate/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-auto-translate?style=flat-square)](LICENSE.md)
+
 Machine translation for [Laravel for Rust](https://laravel.com/rust) through [MyMemory](https://mymemory.translated.net/) (free, no key):
 
 - **Protected text stays verbatim:** `code`, vendor/package ids, CamelCase identifiers and a list of names (Laravel, Filament, Livewire...) are swapped for placeholders MyMemory keeps.
