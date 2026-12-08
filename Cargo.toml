@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-auto-translate"
+name = "jeffersongoncalves-laravel-rust-auto-translate"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Machine translation for Laravel for Rust through MyMemory (free, 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-auto-translate"
 keywords = ["laravel", "translation", "mymemory", "i18n", "machine-translation"]
+
+[lib]
+name = "laravel_rust_auto_translate"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
