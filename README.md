@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-auto-translate](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-auto-translate = { git = "https://github.com/jeffersongoncalves/laravel-rust-auto-translate" }
+laravel-rust-auto-translate = "0.1"
 ```
 
 ```rust
